@@ -1,5 +1,5 @@
 ---
-description: Check before launch: final ads get a separate check; or ask about one claim, landing page or tracking
+description: Check ads before they go live
 argument-hint: <ads, files or pipeline IDs, landing page URL, brand, markets>
 ---
 Check before launch with Growthmodo Instinct: $ARGUMENTS

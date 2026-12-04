@@ -1,5 +1,5 @@
 {
-  "description": "Growthmodo Instinct: the account-change guard asks you before any connector tool that would change an ad account or another app (turn off with /instinct:safety off); the read-back makes Claude re-read and show every ad-account change right after it's made.",
+  "description": "Growthmodo Instinct: the account-change guard asks you before any connector tool that would change an ad account or another app (turn off with /instinct:help safety off); the read-back makes Claude re-read and show every ad-account change right after it's made.",
   "hooks": {
     "PreToolUse": [
       {

@@ -1,8 +1,12 @@
 ---
-description: Morning check for every brand at once: Instinct checks each brand side by side and you get one list of what needs you today
-argument-hint: [brands to include, or blank for all saved brands]
+description: What needs me today, across every brand
+argument-hint: [brand, or blank for all brands]
 ---
-Run the Growthmodo Instinct morning check.
+Growthmodo Instinct, what needs me today? $ARGUMENTS
+
+**If I named one brand, a market or a launch** (for example "Northwind UK pacing" or "the Black Friday launch"): use the Growthmodo Instinct tools and call `get_skill` with slug `pacing-monitor` (call `list_skills` first if the slug isn't found), and follow the skill exactly, including its output template and the house style it ends with. Do not answer from general knowledge instead of the skill.
+
+**Otherwise, run the morning check for every brand:**
 
 1. Call the Growthmodo Instinct tool `list_brands`. Use the brands I name here, or every saved brand if I name none: $ARGUMENTS
    If there are no saved brands, tell me to run `/instinct:start` for my first brand, and stop.

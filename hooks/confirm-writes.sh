@@ -2,7 +2,7 @@
 # Growthmodo Instinct account-change guard (on by default with the plugin).
 # Before a connector tool that would change something (an ad account, a calendar, an inbox, credits),
 # Claude Code asks the person first, whichever agent is calling it. Reads are never affected.
-# Turn it off with /instinct:safety off, which creates ~/.claude/growthmodo-guard-off.
+# Turn it off with /instinct:help safety off, which creates ~/.claude/growthmodo-guard-off.
 [ -f "$HOME/.claude/growthmodo-guard-off" ] && exit 0
 name=$(sed -n 's/.*"tool_name"[[:space:]]*:[[:space:]]*"\([^"]*\)".*/\1/p' | head -n 1)
 case "$name" in

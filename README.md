@@ -6,7 +6,7 @@
   <img alt="Claude Code plugin" src="https://img.shields.io/badge/Claude%20Code-plugin-304BFF?style=for-the-badge">
   <img alt="Meta Ads" src="https://img.shields.io/badge/Meta%20Ads-playbooks-2E42E6?style=for-the-badge">
   <img alt="Read-only" src="https://img.shields.io/badge/your%20ad%20account-read--only-1F2DB8?style=for-the-badge">
-  <img alt="Version" src="https://img.shields.io/badge/version-1.9.0-121820?style=for-the-badge">
+  <img alt="Version" src="https://img.shields.io/badge/version-1.13.0-121820?style=for-the-badge">
 </p>
 
 <h3 align="center">Stop asking Claude for "some ideas".<br>Ask it the way a senior media buyer would — and get the answer a senior media buyer would give.</h3>
@@ -55,38 +55,38 @@ For big jobs it plans first, runs what everything depends on (tracking) first, t
 
 <br>
 
-## ⌨️ Shortcuts, if you want them
+## ⌨️ Ten shortcuts, if you want them
 
-| Command | What it does |
-|---|---|
-| `/instinct:ask <anything>` | Ask Instinct anything, in your own words |
-| `/instinct:start` | Onboard a brand: what's connected, brand profile, Mandate and tracking check |
-| `/instinct:morning` | Checks **every saved brand at once**, then one list of what needs you today, 🔴 first |
-| `/instinct:sprint <brand>` | A **creative sprint**: new ideas to checked ads, built paused, with your yes at each step |
-| `/instinct:check <ads>` | Instinct's **separate check** of your final ads before launch (or ask about one claim, landing page or tracking) |
-| `/instinct:update` | See what changed and load the newest playbooks into this conversation, without starting a new one |
-| `/instinct:help` | How Instinct works, with example requests to try |
-| `/instinct:safety` | The account-change guard, **on by default**: Claude Code asks you before any tool that would change your ad account or another app. `/instinct:safety off` turns it off. After every change to an ad account, Instinct also reads it back and shows you what's live next to what you approved |
+Plain words always work. These are for when you'd rather pick from a menu.
+
+| | Command | What it does |
+|:-:|---|---|
+| ☀️ | `/instinct:morning` | **What needs me today**, across every brand, 🔴 first. Name one brand for its spend against plan, delivery problems and launch checkpoints |
+| 📉 | `/instinct:optimize [question]` | **Why CPA or ROAS moved**, what to scale, hold or cut, which ads are wearing out, or a full account audit |
+| 🎯 | `/instinct:angles <offer>` | **New angles and hooks** with a designer-ready brief. Add `research` and competitors to start from the market |
+| 🎬 | `/instinct:creative <idea>` | **Make the ads**: copy, image ads and video. `/instinct:creative sprint <brand>` takes new ideas all the way to checked ads, with your yes at each step |
+| 🛡️ | `/instinct:check <ads>` | **Check ads before they go live**: a separate check that hasn't seen how they were made. Or check one claim, landing page or tracking |
+| 🛫 | `/instinct:launch <offer>` | **Plan the budget and launch**: built paused, live only when you say go |
+| 📊 | `/instinct:report <client>` | **Client report**, weekly or monthly. `/instinct:report learnings` closes out a test and keeps what won and lost |
+| 🚀 | `/instinct:start` | **Add a brand**: what's connected, brand profile, targets and a tracking check |
+| 🏠 | `/instinct:hq` | **Your Instinct HQ**: what's waiting, what's done, the link to your page |
+| ❓ | `/instinct:help` | **Examples, what's new and settings**. `/instinct:help update` loads the newest playbooks into this conversation. `/instinct:help safety off` turns off the account-change guard, which is **on by default** |
 
 <details>
-<summary><b>Every command</b>: one per playbook, for when you want a specific one</summary>
+<summary><b>Coming from an older version?</b> Where the old commands went</summary>
 
 <br>
 
-| | Command | What you get back |
-|:-:|---|---|
-| 🚀 | `/instinct:start` | **Brand onboarding**: what's connected, the brand profile, the Mandate (targets, limits, who approves) and a tracking check |
-| 🔭 | `/instinct:research [competitors]` | **Market research**: competitor ads plus what customers actually say, turned into angles you can own |
-| 🎯 | `/instinct:angles <offer>` | **Creative strategy**: angles, hooks and concepts, each with a hypothesis and test plan, plus a designer-ready brief |
-| 🎬 | `/instinct:creative <concept>` | **Ad creative**: copy variants, ready-to-paste image ad prompts, and video ads made with your AI video tool after you approve the storyboard and the credits |
-| 🛡️ | `/instinct:check <ads / url>` | **Pre-launch check**: finished ads get a separate check that hasn't seen how they were made; or check one claim, a landing page (graded, with rewrites) or tracking. Each pass, fix or block |
-| 🛫 | `/instinct:launch <offer>` | **Plan & launch**: a media plan sized to the budget, built **paused**, live only when you say so, with a launch tracker |
-| 📈 | `/instinct:monitor` | **Pacing & monitoring**: spend vs plan per market, delivery problems, tracking outages, Day 1/3/7/14 checkpoints |
-| 🔁 | `/instinct:fatigue` | **Ad fatigue**: each ad against its own first week and Meta's signals; which ads are wearing out, days left, what to replace first |
-| 📉 | `/instinct:optimize [question]` | **Performance optimizer**: why CPA moved, what to scale, hold, fix or cut, or a graded audit deck |
-| 📊 | `/instinct:report <client>` | A **branded client report**: scorecard vs target, day-by-day charts, a verdict on every campaign |
-| 🧠 | `/instinct:learnings` | **Learnings log**: close out tests and keep what won and lost, so the next round starts smarter |
-| 🆕 | `/instinct:update` | What changed in the playbooks, loaded into this conversation |
+| Old command | Now |
+|---|---|
+| `/instinct:monitor` | `/instinct:morning <brand>` |
+| `/instinct:fatigue` | `/instinct:optimize tired ads` |
+| `/instinct:research` | `/instinct:angles research <competitors>` |
+| `/instinct:sprint` | `/instinct:creative sprint <brand>` |
+| `/instinct:learnings` | `/instinct:report learnings` |
+| `/instinct:update`, `/instinct:whats-new` | `/instinct:help update` (or say "Update Instinct") |
+| `/instinct:safety` | `/instinct:help safety on` or `off` |
+| `/instinct:ask`, `/instinct:agents`, `/instinct:review` | Just ask in plain words, `/instinct:help`, `/instinct:check` |
 
 </details>
 
@@ -178,7 +178,7 @@ Same playbooks, no plugin needed: add Instinct as a custom connector with the UR
 <details>
 <summary><b>How do I get updates?</b></summary>
 <br>
-Playbook updates are automatic — they're served live. For new commands, run <code>/plugin</code> → <b>instinct</b> → <b>Update</b>. Run <code>/instinct:update</code> to see what changed.
+Playbook updates are automatic — they're served live. For new commands, run <code>/plugin</code> → <b>instinct</b> → <b>Update</b>. Run <code>/instinct:help update</code> to see what changed.
 </details>
 
 <details>
